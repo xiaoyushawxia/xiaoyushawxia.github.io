@@ -1,26 +1,26 @@
 {
   "metric": "pageviews",
-  "views": 2138,
+  "views": 2149,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1200
+      "value": 1207
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 266
+      "value": 268
     },
     {
       "name": "China",
       "code": "CN",
-      "value": 176
+      "value": 177
     },
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 54
+      "value": 55
     },
     {
       "name": "Germany",
@@ -263,7 +263,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 969,
+      "value": 975,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -271,7 +271,7 @@
       "name": "Sydney",
       "country": "Australia",
       "code": "AU",
-      "value": 148,
+      "value": 149,
       "lat": -33.87,
       "lon": 151.21
     },
@@ -287,7 +287,7 @@
       "name": "Singapore",
       "country": "Singapore",
       "code": "SG",
-      "value": 47,
+      "value": 48,
       "lat": 1.29,
       "lon": 103.85
     },
@@ -353,7 +353,7 @@
       "name": "Shanghai",
       "country": "China",
       "code": "CN",
-      "value": 21,
+      "value": 22,
       "lat": 31.22,
       "lon": 121.46
     },
@@ -574,6 +574,14 @@
       "lon": 135.18
     },
     {
+      "name": "Council Bluffs",
+      "country": "United States",
+      "code": "US",
+      "value": 6,
+      "lat": 41.26,
+      "lon": -95.86
+    },
+    {
       "name": "Tempe",
       "country": "United States",
       "code": "US",
@@ -618,14 +626,6 @@
       "country": "India",
       "code": "IN",
       "value": 5
-    },
-    {
-      "name": "Council Bluffs",
-      "country": "United States",
-      "code": "US",
-      "value": 5,
-      "lat": 41.26,
-      "lon": -95.86
     },
     {
       "name": "Durham",
@@ -1432,6 +1432,14 @@
       "value": 1,
       "lat": 50.45,
       "lon": 30.52
+    },
+    {
+      "name": "Albuquerque",
+      "country": "United States",
+      "code": "US",
+      "value": 1,
+      "lat": 35.08,
+      "lon": -106.65
     },
     {
       "name": "Atlanta",
