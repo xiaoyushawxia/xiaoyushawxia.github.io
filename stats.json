@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2149,
+  "views": 2156,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1207
+      "value": 1213
     },
     {
       "name": "United States",
@@ -138,6 +138,11 @@
       "value": 2
     },
     {
+      "name": "Algeria",
+      "code": "DZ",
+      "value": 2
+    },
+    {
       "name": "Estonia",
       "code": "EE",
       "value": 2
@@ -195,11 +200,6 @@
     {
       "name": "Denmark",
       "code": "DK",
-      "value": 1
-    },
-    {
-      "name": "Algeria",
-      "code": "DZ",
       "value": 1
     },
     {
@@ -263,7 +263,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 975,
+      "value": 981,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -904,6 +904,14 @@
       "lon": 33.35
     },
     {
+      "name": "Algiers",
+      "country": "Algeria",
+      "code": "DZ",
+      "value": 2,
+      "lat": 36.73,
+      "lon": 3.09
+    },
+    {
       "name": "Tallinn",
       "country": "Estonia",
       "code": "EE",
@@ -1276,14 +1284,6 @@
       "value": 1,
       "lat": 55.67,
       "lon": 12.4
-    },
-    {
-      "name": "Algiers",
-      "country": "Algeria",
-      "code": "DZ",
-      "value": 1,
-      "lat": 36.73,
-      "lon": 3.09
     },
     {
       "name": "Madrid",
