@@ -1,26 +1,26 @@
 {
   "metric": "pageviews",
-  "views": 2156,
+  "views": 2177,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1213
+      "value": 1230
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 268
+      "value": 269
     },
     {
       "name": "China",
       "code": "CN",
-      "value": 177
+      "value": 178
     },
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 55
+      "value": 56
     },
     {
       "name": "Germany",
@@ -118,6 +118,11 @@
       "value": 3
     },
     {
+      "name": "France",
+      "code": "FR",
+      "value": 3
+    },
+    {
       "name": "Iran",
       "code": "IR",
       "value": 3
@@ -150,11 +155,6 @@
     {
       "name": "Egypt",
       "code": "EG",
-      "value": 2
-    },
-    {
-      "name": "France",
-      "code": "FR",
       "value": 2
     },
     {
@@ -263,7 +263,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 981,
+      "value": 991,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -287,7 +287,7 @@
       "name": "Singapore",
       "country": "Singapore",
       "code": "SG",
-      "value": 48,
+      "value": 49,
       "lat": 1.29,
       "lon": 103.85
     },
@@ -312,20 +312,20 @@
       "value": 32
     },
     {
+      "name": "Brisbane",
+      "country": "Australia",
+      "code": "AU",
+      "value": 31,
+      "lat": -27.47,
+      "lon": 153.03
+    },
+    {
       "name": "Hong Kong",
       "country": "Hong Kong",
       "code": "HK",
       "value": 29,
       "lat": 22.28,
       "lon": 114.17
-    },
-    {
-      "name": "Brisbane",
-      "country": "Australia",
-      "code": "AU",
-      "value": 28,
-      "lat": -27.47,
-      "lon": 153.03
     },
     {
       "name": null,
@@ -388,6 +388,14 @@
       "lon": 13.41
     },
     {
+      "name": "Gold Coast",
+      "country": "Australia",
+      "code": "AU",
+      "value": 15,
+      "lat": -28,
+      "lon": 153.43
+    },
+    {
       "name": "London",
       "country": "United Kingdom",
       "code": "GB",
@@ -430,14 +438,6 @@
       "value": 12,
       "lat": -34.93,
       "lon": 138.6
-    },
-    {
-      "name": "Gold Coast",
-      "country": "Australia",
-      "code": "AU",
-      "value": 12,
-      "lat": -28,
-      "lon": 153.43
     },
     {
       "name": "Chongqing",
@@ -1192,6 +1192,14 @@
       "lon": 145.15
     },
     {
+      "name": "Junee",
+      "country": "Australia",
+      "code": "AU",
+      "value": 1,
+      "lat": -34.87,
+      "lon": 147.58
+    },
+    {
       "name": "Lismore",
       "country": "Australia",
       "code": "AU",
@@ -1214,6 +1222,12 @@
       "value": 1,
       "lat": 42.98,
       "lon": -81.23
+    },
+    {
+      "name": null,
+      "country": "China",
+      "code": "CN",
+      "value": 1
     },
     {
       "name": "Chengdu",
@@ -1300,6 +1314,12 @@
       "value": 1,
       "lat": 60.21,
       "lon": 24.65
+    },
+    {
+      "name": null,
+      "country": "France",
+      "code": "FR",
+      "value": 1
     },
     {
       "name": "Nuuk",
@@ -1488,6 +1508,14 @@
       "value": 1,
       "lat": 39.96,
       "lon": -83
+    },
+    {
+      "name": "Denton",
+      "country": "United States",
+      "code": "US",
+      "value": 1,
+      "lat": 33.21,
+      "lon": -97.13
     },
     {
       "name": "Donaldsonville",
