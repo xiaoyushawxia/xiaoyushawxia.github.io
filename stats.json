@@ -1,16 +1,16 @@
 {
   "metric": "pageviews",
-  "views": 2177,
+  "views": 2206,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1230
+      "value": 1253
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 269
+      "value": 273
     },
     {
       "name": "China",
@@ -45,7 +45,7 @@
     {
       "name": "Hong Kong",
       "code": "HK",
-      "value": 35
+      "value": 37
     },
     {
       "name": "United Kingdom",
@@ -263,7 +263,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 991,
+      "value": 1013,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -323,7 +323,7 @@
       "name": "Hong Kong",
       "country": "Hong Kong",
       "code": "HK",
-      "value": 29,
+      "value": 31,
       "lat": 22.28,
       "lon": 114.17
     },
@@ -396,6 +396,12 @@
       "lon": 153.43
     },
     {
+      "name": null,
+      "country": "China",
+      "code": "CN",
+      "value": 15
+    },
+    {
       "name": "London",
       "country": "United Kingdom",
       "code": "GB",
@@ -404,10 +410,12 @@
       "lon": -0.13
     },
     {
-      "name": null,
-      "country": "China",
-      "code": "CN",
-      "value": 14
+      "name": "Adelaide",
+      "country": "Australia",
+      "code": "AU",
+      "value": 13,
+      "lat": -34.93,
+      "lon": 138.6
     },
     {
       "name": "Suzhou",
@@ -430,14 +438,6 @@
       "value": 13,
       "lat": 31.42,
       "lon": 73.09
-    },
-    {
-      "name": "Adelaide",
-      "country": "Australia",
-      "code": "AU",
-      "value": 12,
-      "lat": -34.93,
-      "lon": 138.6
     },
     {
       "name": "Chongqing",
@@ -530,6 +530,14 @@
       "lon": 80.28
     },
     {
+      "name": "Council Bluffs",
+      "country": "United States",
+      "code": "US",
+      "value": 8,
+      "lat": 41.26,
+      "lon": -95.86
+    },
+    {
       "name": "Nanjing",
       "country": "China",
       "code": "CN",
@@ -572,14 +580,6 @@
       "value": 6,
       "lat": 34.69,
       "lon": 135.18
-    },
-    {
-      "name": "Council Bluffs",
-      "country": "United States",
-      "code": "US",
-      "value": 6,
-      "lat": 41.26,
-      "lon": -95.86
     },
     {
       "name": "Tempe",
@@ -744,6 +744,14 @@
       "value": 4
     },
     {
+      "name": "Glenview",
+      "country": "United States",
+      "code": "US",
+      "value": 4,
+      "lat": 42.07,
+      "lon": -87.79
+    },
+    {
       "name": "San Francisco",
       "country": "United States",
       "code": "US",
@@ -790,14 +798,6 @@
       "value": 3,
       "lat": 41.6,
       "lon": -93.61
-    },
-    {
-      "name": "Glenview",
-      "country": "United States",
-      "code": "US",
-      "value": 3,
-      "lat": 42.07,
-      "lon": -87.79
     },
     {
       "name": "Moses Lake",
@@ -1224,12 +1224,6 @@
       "lon": -81.23
     },
     {
-      "name": null,
-      "country": "China",
-      "code": "CN",
-      "value": 1
-    },
-    {
       "name": "Chengdu",
       "country": "China",
       "code": "CN",
@@ -1546,6 +1540,14 @@
       "country": "United States",
       "code": "US",
       "value": 1
+    },
+    {
+      "name": "New York",
+      "country": "United States",
+      "code": "US",
+      "value": 1,
+      "lat": 40.71,
+      "lon": -74.01
     },
     {
       "name": "Newton",
