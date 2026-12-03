@@ -1,16 +1,16 @@
 {
   "metric": "pageviews",
-  "views": 2206,
+  "views": 2242,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1253
+      "value": 1285
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 273
+      "value": 276
     },
     {
       "name": "China",
@@ -23,13 +23,13 @@
       "value": 56
     },
     {
-      "name": "Germany",
-      "code": "DE",
-      "value": 47
-    },
-    {
       "name": "Japan",
       "code": "JP",
+      "value": 48
+    },
+    {
+      "name": "Germany",
+      "code": "DE",
       "value": 47
     },
     {
@@ -263,7 +263,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1013,
+      "value": 1027,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -271,7 +271,7 @@
       "name": "Sydney",
       "country": "Australia",
       "code": "AU",
-      "value": 149,
+      "value": 151,
       "lat": -33.87,
       "lon": 151.21
     },
@@ -292,6 +292,14 @@
       "lon": 103.85
     },
     {
+      "name": "Brisbane",
+      "country": "Australia",
+      "code": "AU",
+      "value": 47,
+      "lat": -27.47,
+      "lon": 153.03
+    },
+    {
       "name": "Shenzhen",
       "country": "China",
       "code": "CN",
@@ -310,14 +318,6 @@
       "country": "United States",
       "code": "US",
       "value": 32
-    },
-    {
-      "name": "Brisbane",
-      "country": "Australia",
-      "code": "AU",
-      "value": 31,
-      "lat": -27.47,
-      "lon": 153.03
     },
     {
       "name": "Hong Kong",
@@ -506,6 +506,14 @@
       "lon": 115.86
     },
     {
+      "name": "Council Bluffs",
+      "country": "United States",
+      "code": "US",
+      "value": 9,
+      "lat": 41.26,
+      "lon": -95.86
+    },
+    {
       "name": "Zhuhai",
       "country": "China",
       "code": "CN",
@@ -528,14 +536,6 @@
       "value": 8,
       "lat": 13.09,
       "lon": 80.28
-    },
-    {
-      "name": "Council Bluffs",
-      "country": "United States",
-      "code": "US",
-      "value": 8,
-      "lat": 41.26,
-      "lon": -95.86
     },
     {
       "name": "Nanjing",
@@ -634,6 +634,14 @@
       "value": 5,
       "lat": 35.99,
       "lon": -78.9
+    },
+    {
+      "name": "Glenview",
+      "country": "United States",
+      "code": "US",
+      "value": 5,
+      "lat": 42.07,
+      "lon": -87.79
     },
     {
       "name": null,
@@ -742,14 +750,6 @@
       "country": "Taiwan",
       "code": "TW",
       "value": 4
-    },
-    {
-      "name": "Glenview",
-      "country": "United States",
-      "code": "US",
-      "value": 4,
-      "lat": 42.07,
-      "lon": -87.79
     },
     {
       "name": "San Francisco",
@@ -1346,6 +1346,14 @@
       "value": 1
     },
     {
+      "name": "Bunkyo City",
+      "country": "Japan",
+      "code": "JP",
+      "value": 1,
+      "lat": 35.53,
+      "lon": 139.42
+    },
+    {
       "name": "Chiyoda City",
       "country": "Japan",
       "code": "JP",
@@ -1604,6 +1612,14 @@
       "value": 1,
       "lat": 34.42,
       "lon": -119.7
+    },
+    {
+      "name": "Tualatin",
+      "country": "United States",
+      "code": "US",
+      "value": 1,
+      "lat": 45.38,
+      "lon": -122.76
     },
     {
       "name": "Virginia Beach",
