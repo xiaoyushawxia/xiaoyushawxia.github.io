@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2280,
+  "views": 2283,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1316
+      "value": 1319
     },
     {
       "name": "United States",
@@ -263,7 +263,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1057,
+      "value": 1060,
       "lat": -37.81,
       "lon": 144.96
     },
