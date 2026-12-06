@@ -1,26 +1,26 @@
 {
   "metric": "pageviews",
-  "views": 2283,
+  "views": 2296,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1319
+      "value": 1328
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 281
+      "value": 283
     },
     {
       "name": "China",
       "code": "CN",
-      "value": 178
+      "value": 179
     },
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 56
+      "value": 57
     },
     {
       "name": "Germany",
@@ -263,7 +263,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1060,
+      "value": 1069,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -287,7 +287,7 @@
       "name": "Singapore",
       "country": "Singapore",
       "code": "SG",
-      "value": 49,
+      "value": 50,
       "lat": 1.29,
       "lon": 103.85
     },
@@ -380,6 +380,12 @@
       "lon": 90.41
     },
     {
+      "name": null,
+      "country": "China",
+      "code": "CN",
+      "value": 16
+    },
+    {
       "name": "Berlin",
       "country": "Germany",
       "code": "DE",
@@ -394,12 +400,6 @@
       "value": 15,
       "lat": -28,
       "lon": 153.43
-    },
-    {
-      "name": null,
-      "country": "China",
-      "code": "CN",
-      "value": 15
     },
     {
       "name": "London",
@@ -462,6 +462,14 @@
       "value": 11
     },
     {
+      "name": "San Jose",
+      "country": "United States",
+      "code": "US",
+      "value": 11,
+      "lat": 37.34,
+      "lon": -121.89
+    },
+    {
       "name": "Oshawa",
       "country": "Canada",
       "code": "CA",
@@ -488,14 +496,6 @@
       "country": "Netherlands",
       "code": "NL",
       "value": 10
-    },
-    {
-      "name": "San Jose",
-      "country": "United States",
-      "code": "US",
-      "value": 10,
-      "lat": 37.34,
-      "lon": -121.89
     },
     {
       "name": "Perth",
@@ -1454,6 +1454,12 @@
       "value": 1,
       "lat": 50.45,
       "lon": 30.52
+    },
+    {
+      "name": null,
+      "country": "United States",
+      "code": "US",
+      "value": 1
     },
     {
       "name": "Albuquerque",
