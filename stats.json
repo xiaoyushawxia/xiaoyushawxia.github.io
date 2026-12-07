@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2296,
+  "views": 2320,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1328
+      "value": 1346
     },
     {
       "name": "United States",
@@ -15,7 +15,7 @@
     {
       "name": "China",
       "code": "CN",
-      "value": 179
+      "value": 182
     },
     {
       "name": "Singapore",
@@ -63,14 +63,14 @@
       "value": 21
     },
     {
-      "name": "Netherlands",
-      "code": "NL",
+      "name": "Malaysia",
+      "code": "MY",
       "value": 18
     },
     {
-      "name": "Malaysia",
-      "code": "MY",
-      "value": 15
+      "name": "Netherlands",
+      "code": "NL",
+      "value": 18
     },
     {
       "name": "Pakistan",
@@ -263,7 +263,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1069,
+      "value": 1080,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -271,7 +271,7 @@
       "name": "Sydney",
       "country": "Australia",
       "code": "AU",
-      "value": 151,
+      "value": 152,
       "lat": -33.87,
       "lon": 151.21
     },
@@ -303,7 +303,7 @@
       "name": "Shenzhen",
       "country": "China",
       "code": "CN",
-      "value": 42,
+      "value": 43,
       "lat": 22.55,
       "lon": 114.07
     },
@@ -432,6 +432,14 @@
       "value": 13
     },
     {
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "code": "MY",
+      "value": 13,
+      "lat": 3.14,
+      "lon": 101.69
+    },
+    {
       "name": "Faisalabad",
       "country": "Pakistan",
       "code": "PK",
@@ -484,14 +492,6 @@
       "value": 10
     },
     {
-      "name": "Kuala Lumpur",
-      "country": "Malaysia",
-      "code": "MY",
-      "value": 10,
-      "lat": 3.14,
-      "lon": 101.69
-    },
-    {
       "name": null,
       "country": "Netherlands",
       "code": "NL",
@@ -538,6 +538,14 @@
       "lon": 80.28
     },
     {
+      "name": "Guangzhou",
+      "country": "China",
+      "code": "CN",
+      "value": 7,
+      "lat": 23.12,
+      "lon": 113.25
+    },
+    {
       "name": "Nanjing",
       "country": "China",
       "code": "CN",
@@ -566,6 +574,12 @@
       "value": 6,
       "lat": -35.28,
       "lon": 149.13
+    },
+    {
+      "name": "Shepparton - Mooroopna",
+      "country": "Australia",
+      "code": "AU",
+      "value": 6
     },
     {
       "name": "Qingdao",
@@ -604,14 +618,6 @@
       "value": 5,
       "lat": 25.63,
       "lon": 88.64
-    },
-    {
-      "name": "Guangzhou",
-      "country": "China",
-      "code": "CN",
-      "value": 5,
-      "lat": 23.12,
-      "lon": 113.25
     },
     {
       "name": "Waren",
