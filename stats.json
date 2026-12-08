@@ -1,21 +1,21 @@
 {
   "metric": "pageviews",
-  "views": 2320,
+  "views": 2351,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1346
+      "value": 1362
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 283
+      "value": 286
     },
     {
       "name": "China",
       "code": "CN",
-      "value": 182
+      "value": 188
     },
     {
       "name": "Singapore",
@@ -23,13 +23,13 @@
       "value": 57
     },
     {
-      "name": "Germany",
-      "code": "DE",
-      "value": 48
-    },
-    {
       "name": "Japan",
       "code": "JP",
+      "value": 52
+    },
+    {
+      "name": "Germany",
+      "code": "DE",
       "value": 48
     },
     {
@@ -133,6 +133,11 @@
       "value": 3
     },
     {
+      "name": "Macao",
+      "code": "MO",
+      "value": 3
+    },
+    {
       "name": "Andorra",
       "code": "AD",
       "value": 2
@@ -170,11 +175,6 @@
     {
       "name": "Liechtenstein",
       "code": "LI",
-      "value": 2
-    },
-    {
-      "name": "Macao",
-      "code": "MO",
       "value": 2
     },
     {
@@ -223,6 +223,11 @@
       "value": 1
     },
     {
+      "name": "Indonesia",
+      "code": "ID",
+      "value": 1
+    },
+    {
       "name": "Isle of Man",
       "code": "IM",
       "value": 1
@@ -263,7 +268,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1080,
+      "value": 1095,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -271,7 +276,7 @@
       "name": "Sydney",
       "country": "Australia",
       "code": "AU",
-      "value": 152,
+      "value": 153,
       "lat": -33.87,
       "lon": 151.21
     },
@@ -317,7 +322,7 @@
       "name": null,
       "country": "United States",
       "code": "US",
-      "value": 32
+      "value": 34
     },
     {
       "name": "Hong Kong",
@@ -332,6 +337,14 @@
       "country": "Seychelles",
       "code": "SC",
       "value": 28
+    },
+    {
+      "name": "Shanghai",
+      "country": "China",
+      "code": "CN",
+      "value": 24,
+      "lat": 31.22,
+      "lon": 121.46
     },
     {
       "name": "Frankfurt am Main",
@@ -350,12 +363,10 @@
       "lon": 116.4
     },
     {
-      "name": "Shanghai",
+      "name": null,
       "country": "China",
       "code": "CN",
-      "value": 22,
-      "lat": 31.22,
-      "lon": 121.46
+      "value": 20
     },
     {
       "name": "Los Angeles",
@@ -378,12 +389,6 @@
       "value": 16,
       "lat": 23.71,
       "lon": 90.41
-    },
-    {
-      "name": null,
-      "country": "China",
-      "code": "CN",
-      "value": 16
     },
     {
       "name": "Berlin",
@@ -498,20 +503,20 @@
       "value": 10
     },
     {
+      "name": "Council Bluffs",
+      "country": "United States",
+      "code": "US",
+      "value": 10,
+      "lat": 41.26,
+      "lon": -95.86
+    },
+    {
       "name": "Perth",
       "country": "Australia",
       "code": "AU",
       "value": 9,
       "lat": -31.95,
       "lon": 115.86
-    },
-    {
-      "name": "Council Bluffs",
-      "country": "United States",
-      "code": "US",
-      "value": 9,
-      "lat": 41.26,
-      "lon": -95.86
     },
     {
       "name": "Zhuhai",
@@ -604,6 +609,14 @@
       "lon": 135.18
     },
     {
+      "name": "Glenview",
+      "country": "United States",
+      "code": "US",
+      "value": 6,
+      "lat": 42.07,
+      "lon": -87.79
+    },
+    {
       "name": "Tempe",
       "country": "United States",
       "code": "US",
@@ -642,20 +655,20 @@
       "value": 5
     },
     {
+      "name": "Bunkyo City",
+      "country": "Japan",
+      "code": "JP",
+      "value": 5,
+      "lat": 35.53,
+      "lon": 139.42
+    },
+    {
       "name": "Durham",
       "country": "United States",
       "code": "US",
       "value": 5,
       "lat": 35.99,
       "lon": -78.9
-    },
-    {
-      "name": "Glenview",
-      "country": "United States",
-      "code": "US",
-      "value": 5,
-      "lat": 42.07,
-      "lon": -87.79
     },
     {
       "name": null,
@@ -804,6 +817,14 @@
       "value": 3,
       "lat": 6.94,
       "lon": 79.85
+    },
+    {
+      "name": "Macau",
+      "country": "Macao",
+      "code": "MO",
+      "value": 3,
+      "lat": 22.2,
+      "lon": 113.55
     },
     {
       "name": "Chicago",
@@ -1028,14 +1049,6 @@
       "value": 2,
       "lat": 47.14,
       "lon": 9.52
-    },
-    {
-      "name": "Macau",
-      "country": "Macao",
-      "code": "MO",
-      "value": 2,
-      "lat": 22.2,
-      "lon": 113.55
     },
     {
       "name": null,
@@ -1338,6 +1351,14 @@
       "lon": 19.04
     },
     {
+      "name": "Padang",
+      "country": "Indonesia",
+      "code": "ID",
+      "value": 1,
+      "lat": -0.95,
+      "lon": 100.35
+    },
+    {
       "name": "Douglas",
       "country": "Isle of Man",
       "code": "IM",
@@ -1350,14 +1371,6 @@
       "country": "Iran",
       "code": "IR",
       "value": 1
-    },
-    {
-      "name": "Bunkyo City",
-      "country": "Japan",
-      "code": "JP",
-      "value": 1,
-      "lat": 35.53,
-      "lon": 139.42
     },
     {
       "name": "Chiyoda City",
@@ -1460,12 +1473,6 @@
       "value": 1,
       "lat": 50.45,
       "lon": 30.52
-    },
-    {
-      "name": null,
-      "country": "United States",
-      "code": "US",
-      "value": 1
     },
     {
       "name": "Albuquerque",
