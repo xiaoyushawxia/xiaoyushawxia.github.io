@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2351,
+  "views": 2378,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1362
+      "value": 1384
     },
     {
       "name": "United States",
@@ -15,7 +15,7 @@
     {
       "name": "China",
       "code": "CN",
-      "value": 188
+      "value": 193
     },
     {
       "name": "Singapore",
@@ -268,7 +268,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1095,
+      "value": 1116,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -803,6 +803,14 @@
       "lon": 106.63
     },
     {
+      "name": "Shenyang",
+      "country": "China",
+      "code": "CN",
+      "value": 3,
+      "lat": 41.79,
+      "lon": 123.43
+    },
+    {
       "name": "Wuxi",
       "country": "China",
       "code": "CN",
@@ -915,20 +923,26 @@
       "lon": -72.55
     },
     {
+      "name": null,
+      "country": "China",
+      "code": "CN",
+      "value": 2
+    },
+    {
+      "name": "Dalian",
+      "country": "China",
+      "code": "CN",
+      "value": 2,
+      "lat": 38.91,
+      "lon": 121.6
+    },
+    {
       "name": "Jinhua",
       "country": "China",
       "code": "CN",
       "value": 2,
       "lat": 29.11,
       "lon": 119.64
-    },
-    {
-      "name": "Shenyang",
-      "country": "China",
-      "code": "CN",
-      "value": 2,
-      "lat": 41.79,
-      "lon": 123.43
     },
     {
       "name": "Xi'An",
@@ -1225,6 +1239,14 @@
       "value": 1,
       "lat": -28.81,
       "lon": 153.28
+    },
+    {
+      "name": "Newcastle",
+      "country": "Australia",
+      "code": "AU",
+      "value": 1,
+      "lat": -32.93,
+      "lon": 151.78
     },
     {
       "name": "Tamworth",
