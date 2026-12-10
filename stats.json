@@ -1,21 +1,21 @@
 {
   "metric": "pageviews",
-  "views": 2378,
+  "views": 2418,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1384
+      "value": 1414
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 286
+      "value": 293
     },
     {
       "name": "China",
       "code": "CN",
-      "value": 193
+      "value": 194
     },
     {
       "name": "Singapore",
@@ -25,7 +25,7 @@
     {
       "name": "Japan",
       "code": "JP",
-      "value": 52
+      "value": 53
     },
     {
       "name": "Germany",
@@ -248,6 +248,11 @@
       "value": 1
     },
     {
+      "name": "New Zealand",
+      "code": "NZ",
+      "value": 1
+    },
+    {
       "name": "Romania",
       "code": "RO",
       "value": 1
@@ -268,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1116,
+      "value": 1145,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -276,7 +281,7 @@
       "name": "Sydney",
       "country": "Australia",
       "code": "AU",
-      "value": 153,
+      "value": 154,
       "lat": -33.87,
       "lon": 151.21
     },
@@ -355,6 +360,12 @@
       "lon": 8.68
     },
     {
+      "name": null,
+      "country": "China",
+      "code": "CN",
+      "value": 22
+    },
+    {
       "name": "Beijing",
       "country": "China",
       "code": "CN",
@@ -363,18 +374,20 @@
       "lon": 116.4
     },
     {
-      "name": null,
-      "country": "China",
-      "code": "CN",
-      "value": 20
-    },
-    {
       "name": "Los Angeles",
       "country": "United States",
       "code": "US",
       "value": 20,
       "lat": 34.05,
       "lon": -118.24
+    },
+    {
+      "name": "San Jose",
+      "country": "United States",
+      "code": "US",
+      "value": 17,
+      "lat": 37.34,
+      "lon": -121.89
     },
     {
       "name": null,
@@ -473,14 +486,6 @@
       "country": "Japan",
       "code": "JP",
       "value": 11
-    },
-    {
-      "name": "San Jose",
-      "country": "United States",
-      "code": "US",
-      "value": 11,
-      "lat": 37.34,
-      "lon": -121.89
     },
     {
       "name": "Oshawa",
@@ -709,6 +714,14 @@
       "lon": 100.22
     },
     {
+      "name": "Shenyang",
+      "country": "China",
+      "code": "CN",
+      "value": 4,
+      "lat": 41.79,
+      "lon": 123.43
+    },
+    {
       "name": "Xiamen",
       "country": "China",
       "code": "CN",
@@ -803,20 +816,20 @@
       "lon": 106.63
     },
     {
-      "name": "Shenyang",
-      "country": "China",
-      "code": "CN",
-      "value": 3,
-      "lat": 41.79,
-      "lon": 123.43
-    },
-    {
       "name": "Wuxi",
       "country": "China",
       "code": "CN",
       "value": 3,
       "lat": 31.57,
       "lon": 120.29
+    },
+    {
+      "name": "Osaka",
+      "country": "Japan",
+      "code": "JP",
+      "value": 3,
+      "lat": 34.69,
+      "lon": 135.5
     },
     {
       "name": "Colombo",
@@ -921,12 +934,6 @@
       "value": 2,
       "lat": 46.35,
       "lon": -72.55
-    },
-    {
-      "name": null,
-      "country": "China",
-      "code": "CN",
-      "value": 2
     },
     {
       "name": "Dalian",
@@ -1039,14 +1046,6 @@
       "value": 2,
       "lat": 35.86,
       "lon": 139.9
-    },
-    {
-      "name": "Osaka",
-      "country": "Japan",
-      "code": "JP",
-      "value": 2,
-      "lat": 34.69,
-      "lon": 135.5
     },
     {
       "name": "Seoul",
@@ -1451,6 +1450,14 @@
       "lon": 4.36
     },
     {
+      "name": "Auckland",
+      "country": "New Zealand",
+      "code": "NZ",
+      "value": 1,
+      "lat": -36.85,
+      "lon": 174.76
+    },
+    {
       "name": null,
       "country": "Romania",
       "code": "RO",
@@ -1535,6 +1542,14 @@
       "value": 1,
       "lat": 42.36,
       "lon": -71.06
+    },
+    {
+      "name": "Burien",
+      "country": "United States",
+      "code": "US",
+      "value": 1,
+      "lat": 47.47,
+      "lon": -122.35
     },
     {
       "name": "Columbia",
