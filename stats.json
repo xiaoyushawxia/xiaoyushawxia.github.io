@@ -1,26 +1,26 @@
 {
   "metric": "pageviews",
-  "views": 2418,
+  "views": 2449,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1414
+      "value": 1424
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 293
+      "value": 303
     },
     {
       "name": "China",
       "code": "CN",
-      "value": 194
+      "value": 201
     },
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 57
+      "value": 61
     },
     {
       "name": "Japan",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1145,
+      "value": 1155,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -338,6 +338,14 @@
       "lon": 114.17
     },
     {
+      "name": "Los Angeles",
+      "country": "United States",
+      "code": "US",
+      "value": 29,
+      "lat": 34.05,
+      "lon": -118.24
+    },
+    {
       "name": null,
       "country": "Seychelles",
       "code": "SC",
@@ -374,18 +382,10 @@
       "lon": 116.4
     },
     {
-      "name": "Los Angeles",
-      "country": "United States",
-      "code": "US",
-      "value": 20,
-      "lat": 34.05,
-      "lon": -118.24
-    },
-    {
       "name": "San Jose",
       "country": "United States",
       "code": "US",
-      "value": 17,
+      "value": 18,
       "lat": 37.34,
       "lon": -121.89
     },
@@ -480,6 +480,14 @@
       "value": 12,
       "lat": 35.02,
       "lon": 135.75
+    },
+    {
+      "name": "Shenyang",
+      "country": "China",
+      "code": "CN",
+      "value": 11,
+      "lat": 41.79,
+      "lon": 123.43
     },
     {
       "name": null,
@@ -714,14 +722,6 @@
       "lon": 100.22
     },
     {
-      "name": "Shenyang",
-      "country": "China",
-      "code": "CN",
-      "value": 4,
-      "lat": 41.79,
-      "lon": 123.43
-    },
-    {
       "name": "Xiamen",
       "country": "China",
       "code": "CN",
@@ -768,6 +768,12 @@
       "value": 4,
       "lat": 5.97,
       "lon": 116.07
+    },
+    {
+      "name": null,
+      "country": "Singapore",
+      "code": "SG",
+      "value": 4
     },
     {
       "name": "Bursa",
