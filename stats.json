@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2460,
+  "views": 2469,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1433
+      "value": 1441
     },
     {
       "name": "United States",
@@ -38,13 +38,13 @@
       "value": 45
     },
     {
-      "name": "Bangladesh",
-      "code": "BD",
-      "value": 37
-    },
-    {
       "name": "Hong Kong",
       "code": "HK",
+      "value": 38
+    },
+    {
+      "name": "Bangladesh",
+      "code": "BD",
       "value": 37
     },
     {
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1164,
+      "value": 1172,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -333,7 +333,7 @@
       "name": "Hong Kong",
       "country": "Hong Kong",
       "code": "HK",
-      "value": 31,
+      "value": 32,
       "lat": 22.28,
       "lon": 114.17
     },
@@ -496,6 +496,12 @@
       "value": 11
     },
     {
+      "name": null,
+      "country": "Singapore",
+      "code": "SG",
+      "value": 11
+    },
+    {
       "name": "Oshawa",
       "country": "Canada",
       "code": "CA",
@@ -578,12 +584,6 @@
       "value": 7,
       "lat": 52.37,
       "lon": 4.89
-    },
-    {
-      "name": null,
-      "country": "Singapore",
-      "code": "SG",
-      "value": 7
     },
     {
       "name": "Canberra",
@@ -768,12 +768,6 @@
       "value": 4,
       "lat": 5.97,
       "lon": 116.07
-    },
-    {
-      "name": null,
-      "country": "Singapore",
-      "code": "SG",
-      "value": 4
     },
     {
       "name": "Bursa",
