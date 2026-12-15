@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2493,
+  "views": 2517,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1464
+      "value": 1472
     },
     {
       "name": "United States",
@@ -15,12 +15,12 @@
     {
       "name": "China",
       "code": "CN",
-      "value": 204
+      "value": 216
     },
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 61
+      "value": 65
     },
     {
       "name": "Japan",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1192,
+      "value": 1199,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -346,18 +346,18 @@
       "lon": -118.24
     },
     {
+      "name": "Shanghai",
+      "country": "China",
+      "code": "CN",
+      "value": 28,
+      "lat": 31.22,
+      "lon": 121.46
+    },
+    {
       "name": null,
       "country": "Seychelles",
       "code": "SC",
       "value": 28
-    },
-    {
-      "name": "Shanghai",
-      "country": "China",
-      "code": "CN",
-      "value": 25,
-      "lat": 31.22,
-      "lon": 121.46
     },
     {
       "name": "Frankfurt am Main",
@@ -388,6 +388,14 @@
       "value": 18,
       "lat": 37.34,
       "lon": -121.89
+    },
+    {
+      "name": "Suzhou",
+      "country": "China",
+      "code": "CN",
+      "value": 17,
+      "lat": 31.3,
+      "lon": 120.6
     },
     {
       "name": null,
@@ -444,14 +452,6 @@
       "lon": 123.43
     },
     {
-      "name": "Suzhou",
-      "country": "China",
-      "code": "CN",
-      "value": 13,
-      "lat": 31.3,
-      "lon": 120.6
-    },
-    {
       "name": null,
       "country": "United Kingdom",
       "code": "GB",
@@ -480,6 +480,14 @@
       "value": 12,
       "lat": 29.56,
       "lon": 106.56
+    },
+    {
+      "name": "Guangzhou",
+      "country": "China",
+      "code": "CN",
+      "value": 12,
+      "lat": 23.12,
+      "lon": 113.25
     },
     {
       "name": "Kyoto",
@@ -562,12 +570,12 @@
       "lon": 80.28
     },
     {
-      "name": "Guangzhou",
-      "country": "China",
-      "code": "CN",
+      "name": "Canberra",
+      "country": "Australia",
+      "code": "AU",
       "value": 7,
-      "lat": 23.12,
-      "lon": 113.25
+      "lat": -35.28,
+      "lon": 149.13
     },
     {
       "name": "Nanjing",
@@ -584,14 +592,6 @@
       "value": 7,
       "lat": 52.37,
       "lon": 4.89
-    },
-    {
-      "name": "Canberra",
-      "country": "Australia",
-      "code": "AU",
-      "value": 6,
-      "lat": -35.28,
-      "lon": 149.13
     },
     {
       "name": "Shepparton - Mooroopna",
@@ -768,6 +768,12 @@
       "value": 4,
       "lat": 5.97,
       "lon": 116.07
+    },
+    {
+      "name": null,
+      "country": "Singapore",
+      "code": "SG",
+      "value": 4
     },
     {
       "name": "Bursa",
