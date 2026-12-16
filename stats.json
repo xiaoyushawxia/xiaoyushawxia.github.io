@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2517,
+  "views": 2522,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1472
+      "value": 1474
     },
     {
       "name": "United States",
@@ -15,12 +15,12 @@
     {
       "name": "China",
       "code": "CN",
-      "value": 216
+      "value": 218
     },
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 65
+      "value": 66
     },
     {
       "name": "Japan",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1199,
+      "value": 1200,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -281,7 +281,7 @@
       "name": "Sydney",
       "country": "Australia",
       "code": "AU",
-      "value": 155,
+      "value": 156,
       "lat": -33.87,
       "lon": 151.21
     },
@@ -297,7 +297,7 @@
       "name": "Singapore",
       "country": "Singapore",
       "code": "SG",
-      "value": 50,
+      "value": 51,
       "lat": 1.29,
       "lon": 103.85
     },
@@ -436,6 +436,12 @@
       "lon": -0.13
     },
     {
+      "name": null,
+      "country": "Singapore",
+      "code": "SG",
+      "value": 14
+    },
+    {
       "name": "Adelaide",
       "country": "Australia",
       "code": "AU",
@@ -504,18 +510,20 @@
       "value": 11
     },
     {
-      "name": null,
-      "country": "Singapore",
-      "code": "SG",
-      "value": 11
-    },
-    {
       "name": "Oshawa",
       "country": "Canada",
       "code": "CA",
       "value": 10,
       "lat": 43.9,
       "lon": -78.85
+    },
+    {
+      "name": "Zhuhai",
+      "country": "China",
+      "code": "CN",
+      "value": 10,
+      "lat": 22.28,
+      "lon": 113.57
     },
     {
       "name": null,
@@ -544,14 +552,6 @@
       "value": 9,
       "lat": -31.95,
       "lon": 115.86
-    },
-    {
-      "name": "Zhuhai",
-      "country": "China",
-      "code": "CN",
-      "value": 8,
-      "lat": 22.28,
-      "lon": 113.57
     },
     {
       "name": "Prague",
@@ -768,12 +768,6 @@
       "value": 4,
       "lat": 5.97,
       "lon": 116.07
-    },
-    {
-      "name": null,
-      "country": "Singapore",
-      "code": "SG",
-      "value": 4
     },
     {
       "name": "Bursa",
@@ -1496,6 +1490,12 @@
       "value": 1,
       "lat": 59.2,
       "lon": 17.73
+    },
+    {
+      "name": null,
+      "country": "Singapore",
+      "code": "SG",
+      "value": 1
     },
     {
       "name": "Changhua City",
