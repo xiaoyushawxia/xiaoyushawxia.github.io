@@ -14,6 +14,8 @@
  * come from the markup too, so adding a paper needs no change here. The topic
  * choice is mirrored into the URL hash so a filtered view can be linked to,
  * and every paper has an id, so publications.html#<id> opens on that paper.
+ * Put data-first on an <li> to show it first among its year's papers
+ * (e.g. the most recently accepted one).
  */
 (function () {
   'use strict';
@@ -80,7 +82,8 @@
 
   var papers = Array.prototype.slice.call(list.querySelectorAll('.pub-topic-section li[data-topics]'))
     .map(function (li, i) {
-      return { li: li, year: yearOf(li), type: typeOf(li), venue: venueOf(li), role: roleOf(li), order: i };
+      return { li: li, year: yearOf(li), type: typeOf(li), venue: venueOf(li), role: roleOf(li),
+               first: li.hasAttribute('data-first') ? 1 : 0, order: i };
     });
 
   /* Within a year, papers at the same venue sit together; venues keep the
@@ -94,6 +97,7 @@
   });
   papers.sort(function (a, b) {
     return (b.year - a.year) ||
+      (b.first - a.first) ||          /* data-first pins a paper to the top of its year */
       (firstSeen[a.year + '|' + a.venue] - firstSeen[b.year + '|' + b.venue]) ||
       (a.role - b.role) ||
       (a.order - b.order);
