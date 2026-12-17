@@ -1,16 +1,16 @@
 {
   "metric": "pageviews",
-  "views": 2522,
+  "views": 2549,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1474
+      "value": 1493
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 303
+      "value": 306
     },
     {
       "name": "China",
@@ -20,7 +20,7 @@
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 66
+      "value": 67
     },
     {
       "name": "Japan",
@@ -75,7 +75,7 @@
     {
       "name": "Pakistan",
       "code": "PK",
-      "value": 15
+      "value": 18
     },
     {
       "name": "Canada",
@@ -108,6 +108,11 @@
       "value": 4
     },
     {
+      "name": "France",
+      "code": "FR",
+      "value": 4
+    },
+    {
       "name": "Türkiye",
       "code": "TR",
       "value": 4
@@ -115,11 +120,6 @@
     {
       "name": "United Arab Emirates",
       "code": "AE",
-      "value": 3
-    },
-    {
-      "name": "France",
-      "code": "FR",
       "value": 3
     },
     {
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1200,
+      "value": 1217,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -281,7 +281,7 @@
       "name": "Sydney",
       "country": "Australia",
       "code": "AU",
-      "value": 156,
+      "value": 158,
       "lat": -33.87,
       "lon": 151.21
     },
@@ -289,7 +289,7 @@
       "name": "Ashburn",
       "country": "United States",
       "code": "US",
-      "value": 129,
+      "value": 130,
       "lat": 39.04,
       "lon": -77.49
     },
@@ -341,7 +341,7 @@
       "name": "Los Angeles",
       "country": "United States",
       "code": "US",
-      "value": 29,
+      "value": 30,
       "lat": 34.05,
       "lon": -118.24
     },
@@ -439,7 +439,7 @@
       "name": null,
       "country": "Singapore",
       "code": "SG",
-      "value": 14
+      "value": 15
     },
     {
       "name": "Adelaide",
@@ -846,6 +846,14 @@
       "value": 3,
       "lat": 22.2,
       "lon": 113.55
+    },
+    {
+      "name": "Karachi",
+      "country": "Pakistan",
+      "code": "PK",
+      "value": 3,
+      "lat": 24.86,
+      "lon": 67.01
     },
     {
       "name": "Chicago",
@@ -1364,6 +1372,12 @@
       "value": 1
     },
     {
+      "name": null,
+      "country": "France",
+      "code": "FR",
+      "value": 1
+    },
+    {
       "name": "Nuuk",
       "country": "Greenland",
       "code": "GL",
@@ -1612,6 +1626,14 @@
       "value": 1,
       "lat": 37.55,
       "lon": -121.99
+    },
+    {
+      "name": "John Day",
+      "country": "United States",
+      "code": "US",
+      "value": 1,
+      "lat": 44.42,
+      "lon": -118.95
     },
     {
       "name": "Las Vegas Valley",
