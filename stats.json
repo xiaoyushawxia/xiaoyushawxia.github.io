@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2549,
+  "views": 2588,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1493
+      "value": 1527
     },
     {
       "name": "United States",
@@ -15,17 +15,17 @@
     {
       "name": "China",
       "code": "CN",
-      "value": 218
+      "value": 220
     },
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 67
+      "value": 68
     },
     {
       "name": "Japan",
       "code": "JP",
-      "value": 53
+      "value": 54
     },
     {
       "name": "Germany",
@@ -63,6 +63,11 @@
       "value": 21
     },
     {
+      "name": "Pakistan",
+      "code": "PK",
+      "value": 19
+    },
+    {
       "name": "Malaysia",
       "code": "MY",
       "value": 18
@@ -70,11 +75,6 @@
     {
       "name": "Netherlands",
       "code": "NL",
-      "value": 18
-    },
-    {
-      "name": "Pakistan",
-      "code": "PK",
       "value": 18
     },
     {
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1217,
+      "value": 1251,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -399,6 +399,12 @@
     },
     {
       "name": null,
+      "country": "Singapore",
+      "code": "SG",
+      "value": 17
+    },
+    {
+      "name": null,
       "country": "Bangladesh",
       "code": "BD",
       "value": 16
@@ -428,18 +434,20 @@
       "lon": 153.43
     },
     {
+      "name": "Shenyang",
+      "country": "China",
+      "code": "CN",
+      "value": 15,
+      "lat": 41.79,
+      "lon": 123.43
+    },
+    {
       "name": "London",
       "country": "United Kingdom",
       "code": "GB",
       "value": 15,
       "lat": 51.51,
       "lon": -0.13
-    },
-    {
-      "name": null,
-      "country": "Singapore",
-      "code": "SG",
-      "value": 15
     },
     {
       "name": "Adelaide",
@@ -450,18 +458,18 @@
       "lon": 138.6
     },
     {
-      "name": "Shenyang",
-      "country": "China",
-      "code": "CN",
-      "value": 13,
-      "lat": 41.79,
-      "lon": 123.43
-    },
-    {
       "name": null,
       "country": "United Kingdom",
       "code": "GB",
       "value": 13
+    },
+    {
+      "name": "Kyoto",
+      "country": "Japan",
+      "code": "JP",
+      "value": 13,
+      "lat": 35.02,
+      "lon": 135.75
     },
     {
       "name": "Kuala Lumpur",
@@ -494,14 +502,6 @@
       "value": 12,
       "lat": 23.12,
       "lon": 113.25
-    },
-    {
-      "name": "Kyoto",
-      "country": "Japan",
-      "code": "JP",
-      "value": 12,
-      "lat": 35.02,
-      "lon": 135.75
     },
     {
       "name": null,
@@ -770,6 +770,14 @@
       "lon": 116.07
     },
     {
+      "name": "Karachi",
+      "country": "Pakistan",
+      "code": "PK",
+      "value": 4,
+      "lat": 24.86,
+      "lon": 67.01
+    },
+    {
       "name": "Bursa",
       "country": "Türkiye",
       "code": "TR",
@@ -846,14 +854,6 @@
       "value": 3,
       "lat": 22.2,
       "lon": 113.55
-    },
-    {
-      "name": "Karachi",
-      "country": "Pakistan",
-      "code": "PK",
-      "value": 3,
-      "lat": 24.86,
-      "lon": 67.01
     },
     {
       "name": "Chicago",
@@ -1006,6 +1006,12 @@
       "value": 2,
       "lat": 30.06,
       "lon": 31.25
+    },
+    {
+      "name": null,
+      "country": "France",
+      "code": "FR",
+      "value": 2
     },
     {
       "name": "Paris",
@@ -1366,18 +1372,6 @@
       "lon": 24.65
     },
     {
-      "name": null,
-      "country": "France",
-      "code": "FR",
-      "value": 1
-    },
-    {
-      "name": null,
-      "country": "France",
-      "code": "FR",
-      "value": 1
-    },
-    {
       "name": "Nuuk",
       "country": "Greenland",
       "code": "GL",
@@ -1504,12 +1498,6 @@
       "value": 1,
       "lat": 59.2,
       "lon": 17.73
-    },
-    {
-      "name": null,
-      "country": "Singapore",
-      "code": "SG",
-      "value": 1
     },
     {
       "name": "Changhua City",
