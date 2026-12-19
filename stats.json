@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2588,
+  "views": 2639,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1527
+      "value": 1556
     },
     {
       "name": "United States",
@@ -15,17 +15,17 @@
     {
       "name": "China",
       "code": "CN",
-      "value": 220
+      "value": 228
     },
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 68
+      "value": 70
     },
     {
       "name": "Japan",
       "code": "JP",
-      "value": 54
+      "value": 62
     },
     {
       "name": "Germany",
@@ -60,7 +60,7 @@
     {
       "name": "India",
       "code": "IN",
-      "value": 21
+      "value": 25
     },
     {
       "name": "Pakistan",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1251,
+      "value": 1280,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -297,7 +297,7 @@
       "name": "Singapore",
       "country": "Singapore",
       "code": "SG",
-      "value": 51,
+      "value": 52,
       "lat": 1.29,
       "lon": 103.85
     },
@@ -313,7 +313,7 @@
       "name": "Shenzhen",
       "country": "China",
       "code": "CN",
-      "value": 43,
+      "value": 44,
       "lat": 22.55,
       "lon": 114.07
     },
@@ -382,6 +382,14 @@
       "lon": 116.4
     },
     {
+      "name": "Shenyang",
+      "country": "China",
+      "code": "CN",
+      "value": 18,
+      "lat": 41.79,
+      "lon": 123.43
+    },
+    {
       "name": "San Jose",
       "country": "United States",
       "code": "US",
@@ -432,14 +440,6 @@
       "value": 15,
       "lat": -28,
       "lon": 153.43
-    },
-    {
-      "name": "Shenyang",
-      "country": "China",
-      "code": "CN",
-      "value": 15,
-      "lat": 41.79,
-      "lon": 123.43
     },
     {
       "name": "London",
@@ -668,6 +668,12 @@
       "value": 5
     },
     {
+      "name": null,
+      "country": "Japan",
+      "code": "JP",
+      "value": 5
+    },
+    {
       "name": "Bunkyo City",
       "country": "Japan",
       "code": "JP",
@@ -706,6 +712,14 @@
       "lon": 8.55
     },
     {
+      "name": "Dalian",
+      "country": "China",
+      "code": "CN",
+      "value": 4,
+      "lat": 38.91,
+      "lon": 121.6
+    },
+    {
       "name": "Kunming",
       "country": "China",
       "code": "CN",
@@ -736,6 +750,14 @@
       "value": 4,
       "lat": 12.97,
       "lon": 77.59
+    },
+    {
+      "name": "Delhi",
+      "country": "India",
+      "code": "IN",
+      "value": 4,
+      "lat": 28.65,
+      "lon": 77.23
     },
     {
       "name": "Kawasaki",
@@ -838,6 +860,14 @@
       "value": 3,
       "lat": 34.69,
       "lon": 135.5
+    },
+    {
+      "name": "Suginami City",
+      "country": "Japan",
+      "code": "JP",
+      "value": 3,
+      "lat": 36.2,
+      "lon": 140.28
     },
     {
       "name": "Colombo",
@@ -952,12 +982,10 @@
       "lon": -72.55
     },
     {
-      "name": "Dalian",
+      "name": null,
       "country": "China",
       "code": "CN",
-      "value": 2,
-      "lat": 38.91,
-      "lon": 121.6
+      "value": 2
     },
     {
       "name": "Jinhua",
@@ -1498,6 +1526,12 @@
       "value": 1,
       "lat": 59.2,
       "lon": 17.73
+    },
+    {
+      "name": null,
+      "country": "Singapore",
+      "code": "SG",
+      "value": 1
     },
     {
       "name": "Changhua City",
