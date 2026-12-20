@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2639,
+  "views": 2650,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1556
+      "value": 1566
     },
     {
       "name": "United States",
@@ -20,7 +20,7 @@
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 70
+      "value": 71
     },
     {
       "name": "Japan",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1280,
+      "value": 1290,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -297,7 +297,7 @@
       "name": "Singapore",
       "country": "Singapore",
       "code": "SG",
-      "value": 52,
+      "value": 53,
       "lat": 1.29,
       "lon": 103.85
     },
@@ -360,18 +360,18 @@
       "value": 28
     },
     {
+      "name": null,
+      "country": "China",
+      "code": "CN",
+      "value": 24
+    },
+    {
       "name": "Frankfurt am Main",
       "country": "Germany",
       "code": "DE",
       "value": 24,
       "lat": 50.12,
       "lon": 8.68
-    },
-    {
-      "name": null,
-      "country": "China",
-      "code": "CN",
-      "value": 22
     },
     {
       "name": "Beijing",
@@ -390,6 +390,12 @@
       "lon": 123.43
     },
     {
+      "name": null,
+      "country": "Singapore",
+      "code": "SG",
+      "value": 18
+    },
+    {
       "name": "San Jose",
       "country": "United States",
       "code": "US",
@@ -404,12 +410,6 @@
       "value": 17,
       "lat": 31.3,
       "lon": 120.6
-    },
-    {
-      "name": null,
-      "country": "Singapore",
-      "code": "SG",
-      "value": 17
     },
     {
       "name": null,
@@ -432,6 +432,12 @@
       "value": 16,
       "lat": 52.52,
       "lon": 13.41
+    },
+    {
+      "name": null,
+      "country": "Japan",
+      "code": "JP",
+      "value": 16
     },
     {
       "name": "Gold Coast",
@@ -502,12 +508,6 @@
       "value": 12,
       "lat": 23.12,
       "lon": 113.25
-    },
-    {
-      "name": null,
-      "country": "Japan",
-      "code": "JP",
-      "value": 11
     },
     {
       "name": "Oshawa",
@@ -665,12 +665,6 @@
       "name": null,
       "country": "India",
       "code": "IN",
-      "value": 5
-    },
-    {
-      "name": null,
-      "country": "Japan",
-      "code": "JP",
       "value": 5
     },
     {
@@ -980,12 +974,6 @@
       "value": 2,
       "lat": 46.35,
       "lon": -72.55
-    },
-    {
-      "name": null,
-      "country": "China",
-      "code": "CN",
-      "value": 2
     },
     {
       "name": "Jinhua",
@@ -1526,12 +1514,6 @@
       "value": 1,
       "lat": 59.2,
       "lon": 17.73
-    },
-    {
-      "name": null,
-      "country": "Singapore",
-      "code": "SG",
-      "value": 1
     },
     {
       "name": "Changhua City",
