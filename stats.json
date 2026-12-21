@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2650,
+  "views": 2657,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1566
+      "value": 1569
     },
     {
       "name": "United States",
@@ -15,12 +15,12 @@
     {
       "name": "China",
       "code": "CN",
-      "value": 228
+      "value": 231
     },
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 71
+      "value": 72
     },
     {
       "name": "Japan",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1290,
+      "value": 1293,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -297,7 +297,7 @@
       "name": "Singapore",
       "country": "Singapore",
       "code": "SG",
-      "value": 53,
+      "value": 54,
       "lat": 1.29,
       "lon": 103.85
     },
@@ -313,7 +313,7 @@
       "name": "Shenzhen",
       "country": "China",
       "code": "CN",
-      "value": 44,
+      "value": 45,
       "lat": 22.55,
       "lon": 114.07
     },
@@ -385,7 +385,7 @@
       "name": "Shenyang",
       "country": "China",
       "code": "CN",
-      "value": 18,
+      "value": 20,
       "lat": 41.79,
       "lon": 123.43
     },
