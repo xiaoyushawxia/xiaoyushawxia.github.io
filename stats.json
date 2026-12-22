@@ -1,16 +1,16 @@
 {
   "metric": "pageviews",
-  "views": 2657,
+  "views": 2735,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1569
+      "value": 1629
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 306
+      "value": 307
     },
     {
       "name": "China",
@@ -20,17 +20,17 @@
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 72
+      "value": 75
     },
     {
       "name": "Japan",
       "code": "JP",
-      "value": 62
+      "value": 69
     },
     {
       "name": "Germany",
       "code": "DE",
-      "value": 48
+      "value": 50
     },
     {
       "name": "Taiwan",
@@ -98,6 +98,11 @@
       "value": 8
     },
     {
+      "name": "Macao",
+      "code": "MO",
+      "value": 8
+    },
+    {
       "name": "Argentina",
       "code": "AR",
       "value": 4
@@ -130,11 +135,6 @@
     {
       "name": "Sri Lanka",
       "code": "LK",
-      "value": 3
-    },
-    {
-      "name": "Macao",
-      "code": "MO",
       "value": 3
     },
     {
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1293,
+      "value": 1342,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -281,7 +281,7 @@
       "name": "Sydney",
       "country": "Australia",
       "code": "AU",
-      "value": 158,
+      "value": 165,
       "lat": -33.87,
       "lon": 151.21
     },
@@ -297,7 +297,7 @@
       "name": "Singapore",
       "country": "Singapore",
       "code": "SG",
-      "value": 54,
+      "value": 57,
       "lat": 1.29,
       "lon": 103.85
     },
@@ -305,7 +305,7 @@
       "name": "Brisbane",
       "country": "Australia",
       "code": "AU",
-      "value": 47,
+      "value": 50,
       "lat": -27.47,
       "lon": 153.03
     },
@@ -327,7 +327,7 @@
       "name": null,
       "country": "United States",
       "code": "US",
-      "value": 34
+      "value": 35
     },
     {
       "name": "Hong Kong",
@@ -459,7 +459,7 @@
       "name": "Adelaide",
       "country": "Australia",
       "code": "AU",
-      "value": 13,
+      "value": 14,
       "lat": -34.93,
       "lon": 138.6
     },
@@ -568,6 +568,22 @@
       "value": 8,
       "lat": 13.09,
       "lon": 80.28
+    },
+    {
+      "name": "Suginami City",
+      "country": "Japan",
+      "code": "JP",
+      "value": 8,
+      "lat": 36.2,
+      "lon": 140.28
+    },
+    {
+      "name": "Macau",
+      "country": "Macao",
+      "code": "MO",
+      "value": 8,
+      "lat": 22.2,
+      "lon": 113.55
     },
     {
       "name": "Canberra",
@@ -856,28 +872,12 @@
       "lon": 135.5
     },
     {
-      "name": "Suginami City",
-      "country": "Japan",
-      "code": "JP",
-      "value": 3,
-      "lat": 36.2,
-      "lon": 140.28
-    },
-    {
       "name": "Colombo",
       "country": "Sri Lanka",
       "code": "LK",
       "value": 3,
       "lat": 6.94,
       "lon": 79.85
-    },
-    {
-      "name": "Macau",
-      "country": "Macao",
-      "code": "MO",
-      "value": 3,
-      "lat": 22.2,
-      "lon": 113.55
     },
     {
       "name": "Chicago",
@@ -998,6 +998,14 @@
       "value": 2,
       "lat": 35.17,
       "lon": 33.35
+    },
+    {
+      "name": "Munich",
+      "country": "Germany",
+      "code": "DE",
+      "value": 2,
+      "lat": 48.14,
+      "lon": 11.58
     },
     {
       "name": "Algiers",
@@ -1426,6 +1434,12 @@
       "value": 1
     },
     {
+      "name": null,
+      "country": "Japan",
+      "code": "JP",
+      "value": 1
+    },
+    {
       "name": "Chiyoda City",
       "country": "Japan",
       "code": "JP",
@@ -1440,6 +1454,14 @@
       "value": 1,
       "lat": 35.73,
       "lon": 139.82
+    },
+    {
+      "name": "Toyota",
+      "country": "Japan",
+      "code": "JP",
+      "value": 1,
+      "lat": 35.08,
+      "lon": 137.15
     },
     {
       "name": "Esch-sur-Alzette",
