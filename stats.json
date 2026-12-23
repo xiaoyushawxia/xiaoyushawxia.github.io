@@ -1,31 +1,31 @@
 {
   "metric": "pageviews",
-  "views": 2735,
+  "views": 2783,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1629
+      "value": 1655
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 307
+      "value": 313
     },
     {
       "name": "China",
       "code": "CN",
-      "value": 231
+      "value": 240
     },
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 75
+      "value": 77
     },
     {
       "name": "Japan",
       "code": "JP",
-      "value": 69
+      "value": 74
     },
     {
       "name": "Germany",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1342,
+      "value": 1365,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -297,7 +297,7 @@
       "name": "Singapore",
       "country": "Singapore",
       "code": "SG",
-      "value": 57,
+      "value": 59,
       "lat": 1.29,
       "lon": 103.85
     },
@@ -305,7 +305,7 @@
       "name": "Brisbane",
       "country": "Australia",
       "code": "AU",
-      "value": 50,
+      "value": 53,
       "lat": -27.47,
       "lon": 153.03
     },
@@ -313,9 +313,17 @@
       "name": "Shenzhen",
       "country": "China",
       "code": "CN",
-      "value": 45,
+      "value": 46,
       "lat": 22.55,
       "lon": 114.07
+    },
+    {
+      "name": "Los Angeles",
+      "country": "United States",
+      "code": "US",
+      "value": 36,
+      "lat": 34.05,
+      "lon": -118.24
     },
     {
       "name": null,
@@ -336,14 +344,6 @@
       "value": 32,
       "lat": 22.28,
       "lon": 114.17
-    },
-    {
-      "name": "Los Angeles",
-      "country": "United States",
-      "code": "US",
-      "value": 30,
-      "lat": 34.05,
-      "lon": -118.24
     },
     {
       "name": "Shanghai",
@@ -385,9 +385,23 @@
       "name": "Shenyang",
       "country": "China",
       "code": "CN",
-      "value": 20,
+      "value": 21,
       "lat": 41.79,
       "lon": 123.43
+    },
+    {
+      "name": "Guangzhou",
+      "country": "China",
+      "code": "CN",
+      "value": 19,
+      "lat": 23.12,
+      "lon": 113.25
+    },
+    {
+      "name": null,
+      "country": "Japan",
+      "code": "JP",
+      "value": 19
     },
     {
       "name": null,
@@ -432,12 +446,6 @@
       "value": 16,
       "lat": 52.52,
       "lon": 13.41
-    },
-    {
-      "name": null,
-      "country": "Japan",
-      "code": "JP",
-      "value": 16
     },
     {
       "name": "Gold Coast",
@@ -500,14 +508,6 @@
       "value": 12,
       "lat": 29.56,
       "lon": 106.56
-    },
-    {
-      "name": "Guangzhou",
-      "country": "China",
-      "code": "CN",
-      "value": 12,
-      "lat": 23.12,
-      "lon": 113.25
     },
     {
       "name": "Oshawa",
@@ -600,6 +600,14 @@
       "value": 7,
       "lat": 32.06,
       "lon": 118.78
+    },
+    {
+      "name": "Shinjuku City",
+      "country": "Japan",
+      "code": "JP",
+      "value": 7,
+      "lat": 35.69,
+      "lon": 139.71
     },
     {
       "name": "Amsterdam",
@@ -784,14 +792,6 @@
       "value": 4,
       "lat": 35.64,
       "lon": 139.65
-    },
-    {
-      "name": "Shinjuku City",
-      "country": "Japan",
-      "code": "JP",
-      "value": 4,
-      "lat": 35.69,
-      "lon": 139.71
     },
     {
       "name": "Kota Kinabalu",
@@ -1431,12 +1431,6 @@
       "name": null,
       "country": "Iran",
       "code": "IR",
-      "value": 1
-    },
-    {
-      "name": null,
-      "country": "Japan",
-      "code": "JP",
       "value": 1
     },
     {
