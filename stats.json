@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2783,
+  "views": 2820,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1655
+      "value": 1678
     },
     {
       "name": "United States",
@@ -15,7 +15,7 @@
     {
       "name": "China",
       "code": "CN",
-      "value": 240
+      "value": 248
     },
     {
       "name": "Singapore",
@@ -30,7 +30,7 @@
     {
       "name": "Germany",
       "code": "DE",
-      "value": 50
+      "value": 52
     },
     {
       "name": "Taiwan",
@@ -40,7 +40,7 @@
     {
       "name": "Hong Kong",
       "code": "HK",
-      "value": 38
+      "value": 40
     },
     {
       "name": "Bangladesh",
@@ -65,7 +65,7 @@
     {
       "name": "Pakistan",
       "code": "PK",
-      "value": 19
+      "value": 21
     },
     {
       "name": "Malaysia",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1365,
+      "value": 1388,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -313,7 +313,7 @@
       "name": "Shenzhen",
       "country": "China",
       "code": "CN",
-      "value": 46,
+      "value": 47,
       "lat": 22.55,
       "lon": 114.07
     },
@@ -341,7 +341,7 @@
       "name": "Hong Kong",
       "country": "Hong Kong",
       "code": "HK",
-      "value": 32,
+      "value": 34,
       "lat": 22.28,
       "lon": 114.17
     },
@@ -360,26 +360,34 @@
       "value": 28
     },
     {
+      "name": "Frankfurt am Main",
+      "country": "Germany",
+      "code": "DE",
+      "value": 25,
+      "lat": 50.12,
+      "lon": 8.68
+    },
+    {
       "name": null,
       "country": "China",
       "code": "CN",
       "value": 24
     },
     {
-      "name": "Frankfurt am Main",
-      "country": "Germany",
-      "code": "DE",
-      "value": 24,
-      "lat": 50.12,
-      "lon": 8.68
-    },
-    {
       "name": "Beijing",
       "country": "China",
       "code": "CN",
-      "value": 22,
+      "value": 23,
       "lat": 39.91,
       "lon": 116.4
+    },
+    {
+      "name": "Guangzhou",
+      "country": "China",
+      "code": "CN",
+      "value": 21,
+      "lat": 23.12,
+      "lon": 113.25
     },
     {
       "name": "Shenyang",
@@ -388,14 +396,6 @@
       "value": 21,
       "lat": 41.79,
       "lon": 123.43
-    },
-    {
-      "name": "Guangzhou",
-      "country": "China",
-      "code": "CN",
-      "value": 19,
-      "lat": 23.12,
-      "lon": 113.25
     },
     {
       "name": null,
@@ -646,6 +646,14 @@
       "lon": 135.18
     },
     {
+      "name": "Karachi",
+      "country": "Pakistan",
+      "code": "PK",
+      "value": 6,
+      "lat": 24.86,
+      "lon": 67.01
+    },
+    {
       "name": "Glenview",
       "country": "United States",
       "code": "US",
@@ -738,6 +746,14 @@
       "lon": 121.6
     },
     {
+      "name": "Harbin",
+      "country": "China",
+      "code": "CN",
+      "value": 4,
+      "lat": 45.75,
+      "lon": 126.65
+    },
+    {
       "name": "Kunming",
       "country": "China",
       "code": "CN",
@@ -800,14 +816,6 @@
       "value": 4,
       "lat": 5.97,
       "lon": 116.07
-    },
-    {
-      "name": "Karachi",
-      "country": "Pakistan",
-      "code": "PK",
-      "value": 4,
-      "lat": 24.86,
-      "lon": 67.01
     },
     {
       "name": "Bursa",
@@ -1370,6 +1378,14 @@
       "value": 1,
       "lat": 54.09,
       "lon": 12.14
+    },
+    {
+      "name": "Saarbrucken",
+      "country": "Germany",
+      "code": "DE",
+      "value": 1,
+      "lat": 49.23,
+      "lon": 7.01
     },
     {
       "name": "Glostrup",
