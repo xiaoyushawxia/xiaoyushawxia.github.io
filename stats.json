@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2847,
+  "views": 2876,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1694
+      "value": 1717
     },
     {
       "name": "United States",
@@ -15,12 +15,12 @@
     {
       "name": "China",
       "code": "CN",
-      "value": 249
+      "value": 250
     },
     {
       "name": "Singapore",
       "code": "SG",
-      "value": 77
+      "value": 79
     },
     {
       "name": "Japan",
@@ -83,6 +83,11 @@
       "value": 13
     },
     {
+      "name": "Macao",
+      "code": "MO",
+      "value": 11
+    },
+    {
       "name": "Italy",
       "code": "IT",
       "value": 10
@@ -100,11 +105,6 @@
     {
       "name": "Czechia",
       "code": "CZ",
-      "value": 8
-    },
-    {
-      "name": "Macao",
-      "code": "MO",
       "value": 8
     },
     {
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1399,
+      "value": 1422,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -297,7 +297,7 @@
       "name": "Singapore",
       "country": "Singapore",
       "code": "SG",
-      "value": 59,
+      "value": 60,
       "lat": 1.29,
       "lon": 103.85
     },
@@ -377,7 +377,7 @@
       "name": "Beijing",
       "country": "China",
       "code": "CN",
-      "value": 23,
+      "value": 24,
       "lat": 39.91,
       "lon": 116.4
     },
@@ -407,7 +407,7 @@
       "name": null,
       "country": "Singapore",
       "code": "SG",
-      "value": 18
+      "value": 19
     },
     {
       "name": "San Jose",
@@ -510,6 +510,14 @@
       "lon": 106.56
     },
     {
+      "name": "Macau",
+      "country": "Macao",
+      "code": "MO",
+      "value": 11,
+      "lat": 22.2,
+      "lon": 113.55
+    },
+    {
       "name": "Oshawa",
       "country": "Canada",
       "code": "CA",
@@ -554,6 +562,12 @@
       "lon": 115.86
     },
     {
+      "name": null,
+      "country": "Argentina",
+      "code": "AR",
+      "value": 8
+    },
+    {
       "name": "Prague",
       "country": "Czechia",
       "code": "CZ",
@@ -576,14 +590,6 @@
       "value": 8,
       "lat": 36.2,
       "lon": 140.28
-    },
-    {
-      "name": "Macau",
-      "country": "Macao",
-      "code": "MO",
-      "value": 8,
-      "lat": 22.2,
-      "lon": 113.55
     },
     {
       "name": "Canberra",
@@ -722,18 +728,6 @@
       "value": 5,
       "lat": 35.99,
       "lon": -78.9
-    },
-    {
-      "name": null,
-      "country": "Argentina",
-      "code": "AR",
-      "value": 4
-    },
-    {
-      "name": null,
-      "country": "Argentina",
-      "code": "AR",
-      "value": 4
     },
     {
       "name": "Port Macquarie",
