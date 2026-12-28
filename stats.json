@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2902,
+  "views": 2931,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1741
+      "value": 1761
     },
     {
       "name": "United States",
@@ -15,7 +15,7 @@
     {
       "name": "China",
       "code": "CN",
-      "value": 250
+      "value": 258
     },
     {
       "name": "Singapore",
@@ -25,7 +25,7 @@
     {
       "name": "Japan",
       "code": "JP",
-      "value": 74
+      "value": 75
     },
     {
       "name": "Germany",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1446,
+      "value": 1466,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -508,6 +508,14 @@
       "value": 12,
       "lat": 29.56,
       "lon": 106.56
+    },
+    {
+      "name": "Harbin",
+      "country": "China",
+      "code": "CN",
+      "value": 11,
+      "lat": 45.75,
+      "lon": 126.65
     },
     {
       "name": "Macau",
@@ -754,14 +762,6 @@
       "lon": 121.6
     },
     {
-      "name": "Harbin",
-      "country": "China",
-      "code": "CN",
-      "value": 4,
-      "lat": 45.75,
-      "lon": 126.65
-    },
-    {
       "name": "Kunming",
       "country": "China",
       "code": "CN",
@@ -878,6 +878,14 @@
       "value": 3,
       "lat": 31.57,
       "lon": 120.29
+    },
+    {
+      "name": "Xi'An",
+      "country": "China",
+      "code": "CN",
+      "value": 3,
+      "lat": 34.26,
+      "lon": 108.93
     },
     {
       "name": "Osaka",
@@ -998,14 +1006,6 @@
       "value": 2,
       "lat": 29.11,
       "lon": 119.64
-    },
-    {
-      "name": "Xi'An",
-      "country": "China",
-      "code": "CN",
-      "value": 2,
-      "lat": 34.26,
-      "lon": 108.93
     },
     {
       "name": "Nicosia",
@@ -1456,6 +1456,14 @@
       "value": 1,
       "lat": 35.68,
       "lon": 139.75
+    },
+    {
+      "name": "Shibuya",
+      "country": "Japan",
+      "code": "JP",
+      "value": 1,
+      "lat": 35.66,
+      "lon": 139.71
     },
     {
       "name": "Sumida City",
