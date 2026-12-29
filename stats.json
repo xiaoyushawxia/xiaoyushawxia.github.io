@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2931,
+  "views": 2957,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1761
+      "value": 1781
     },
     {
       "name": "United States",
@@ -15,7 +15,7 @@
     {
       "name": "China",
       "code": "CN",
-      "value": 258
+      "value": 264
     },
     {
       "name": "Singapore",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1466,
+      "value": 1485,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -281,7 +281,7 @@
       "name": "Sydney",
       "country": "Australia",
       "code": "AU",
-      "value": 170,
+      "value": 171,
       "lat": -33.87,
       "lon": 151.21
     },
@@ -313,7 +313,7 @@
       "name": "Shenzhen",
       "country": "China",
       "code": "CN",
-      "value": 47,
+      "value": 48,
       "lat": 22.55,
       "lon": 114.07
     },
@@ -360,6 +360,14 @@
       "value": 28
     },
     {
+      "name": "Beijing",
+      "country": "China",
+      "code": "CN",
+      "value": 27,
+      "lat": 39.91,
+      "lon": 116.4
+    },
+    {
       "name": "Frankfurt am Main",
       "country": "Germany",
       "code": "DE",
@@ -372,14 +380,6 @@
       "country": "China",
       "code": "CN",
       "value": 24
-    },
-    {
-      "name": "Beijing",
-      "country": "China",
-      "code": "CN",
-      "value": 24,
-      "lat": 39.91,
-      "lon": 116.4
     },
     {
       "name": "Guangzhou",
@@ -472,6 +472,14 @@
       "lon": 138.6
     },
     {
+      "name": "Harbin",
+      "country": "China",
+      "code": "CN",
+      "value": 13,
+      "lat": 45.75,
+      "lon": 126.65
+    },
+    {
       "name": null,
       "country": "United Kingdom",
       "code": "GB",
@@ -508,14 +516,6 @@
       "value": 12,
       "lat": 29.56,
       "lon": 106.56
-    },
-    {
-      "name": "Harbin",
-      "country": "China",
-      "code": "CN",
-      "value": 11,
-      "lat": 45.75,
-      "lon": 126.65
     },
     {
       "name": "Macau",
