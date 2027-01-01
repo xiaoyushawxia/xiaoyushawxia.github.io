@@ -1,11 +1,11 @@
 {
   "metric": "pageviews",
-  "views": 2983,
+  "views": 3006,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1802
+      "value": 1825
     },
     {
       "name": "United States",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1505,
+      "value": 1528,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -326,6 +326,12 @@
       "lon": 114.17
     },
     {
+      "name": null,
+      "country": "United States",
+      "code": "US",
+      "value": 36
+    },
+    {
       "name": "Los Angeles",
       "country": "United States",
       "code": "US",
@@ -337,12 +343,6 @@
       "name": null,
       "country": "Taiwan",
       "code": "TW",
-      "value": 35
-    },
-    {
-      "name": null,
-      "country": "United States",
-      "code": "US",
       "value": 35
     },
     {
@@ -1580,12 +1580,6 @@
       "value": 1,
       "lat": 50.45,
       "lon": 30.52
-    },
-    {
-      "name": null,
-      "country": "United States",
-      "code": "US",
-      "value": 1
     },
     {
       "name": "Albuquerque",
