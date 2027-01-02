@@ -1,16 +1,16 @@
 {
   "metric": "pageviews",
-  "views": 3006,
+  "views": 3013,
   "countries": [
     {
       "name": "Australia",
       "code": "AU",
-      "value": 1825
+      "value": 1830
     },
     {
       "name": "United States",
       "code": "US",
-      "value": 315
+      "value": 317
     },
     {
       "name": "China",
@@ -273,7 +273,7 @@
       "name": "Melbourne",
       "country": "Australia",
       "code": "AU",
-      "value": 1528,
+      "value": 1533,
       "lat": -37.81,
       "lon": 144.96
     },
@@ -318,6 +318,14 @@
       "lon": 114.07
     },
     {
+      "name": "Los Angeles",
+      "country": "United States",
+      "code": "US",
+      "value": 38,
+      "lat": 34.05,
+      "lon": -118.24
+    },
+    {
       "name": "Hong Kong",
       "country": "Hong Kong",
       "code": "HK",
@@ -330,14 +338,6 @@
       "country": "United States",
       "code": "US",
       "value": 36
-    },
-    {
-      "name": "Los Angeles",
-      "country": "United States",
-      "code": "US",
-      "value": 36,
-      "lat": 34.05,
-      "lon": -118.24
     },
     {
       "name": null,
